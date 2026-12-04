@@ -1,0 +1,445 @@
+{
+ "schema": 2,
+ "version": "2026.12.04.1200",
+ "safariVersion": "17",
+ "converter": {
+  "repository": "https://github.com/AdguardTeam/SafariConverterLib.git",
+  "tag": "v4.3.0",
+  "commit": "7a2e93f0afa70479cc59985f332025236c3f0c39",
+  "license": "GPL-3.0"
+ },
+ "lists": {
+  "ads": {
+   "rules": 61859,
+   "bytes": 7755642,
+   "sha256": "f87412a21b0bbf83f80a335f40fe927bae84476d66ff5c4879e3f94d636adbe3",
+   "sourceRules": 80357,
+   "conversionErrors": 39,
+   "sources": [
+    {
+     "name": "EasyList",
+     "url": "https://easylist.to/easylist/easylist.txt",
+     "version": "202612041150",
+     "sha256": "981738287943e2a68bd7efff9a38c16edaa0d455ba732bf9ddf2cf352e02c3c5",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors (https://easylist.to/). Dual licensed GPLv3+ or CC BY-SA 3.0+; bitClear uses it under CC BY-SA 3.0."
+    }
+   ],
+   "path": "2026.12.04.1200/ads.json"
+  },
+  "privacy": {
+   "rules": 56920,
+   "bytes": 6210400,
+   "sha256": "2abe57dc52031b076297d4c083b609824bdd803c452a14b4e90540591a78aeef",
+   "sourceRules": 56911,
+   "conversionErrors": 43,
+   "sources": [
+    {
+     "name": "EasyPrivacy",
+     "url": "https://easylist.to/easylist/easyprivacy.txt",
+     "version": "202612041150",
+     "sha256": "26438d4c0fa6582ff97e4052ff3b9872d9f93c07f450150c950d428b8e283fb1",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors (https://easylist.to/). Dual licensed GPLv3+ or CC BY-SA 3.0+; bitClear uses it under CC BY-SA 3.0."
+    }
+   ],
+   "path": "2026.12.04.1200/privacy.json"
+  },
+  "annoyances": {
+   "rules": 18728,
+   "bytes": 3661162,
+   "sha256": "8f71d1b5d172155412f00e6f45e68f2d8ee73b56a07a9f39471673a2f54e3601",
+   "sourceRules": 54329,
+   "conversionErrors": 0,
+   "sources": [
+    {
+     "name": "Fanboy's Annoyance List (includes EasyList Cookie List)",
+     "url": "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
+     "version": "202612041100",
+     "sha256": "2c0bd8adb9b845cbb2ccca53ef40b15c14c768c53a202d1814e4a77112e6651e",
+     "license": "CC-BY-3.0",
+     "attribution": "Fanboy and the EasyList authors (https://easylist.to/). Licensed CC BY 3.0."
+    }
+   ],
+   "path": "2026.12.04.1200/annoyances.json"
+  },
+  "regional-de": {
+   "rules": 4062,
+   "bytes": 707906,
+   "sha256": "58438aa6d2e24fb96f70a7018aafcc15c57a0e69db9b28f1f4c32af045336401",
+   "sourceRules": 6047,
+   "conversionErrors": 10,
+   "sources": [
+    {
+     "name": "EasyList Germany",
+     "url": "https://easylist.to/easylistgermany/easylistgermany.txt",
+     "version": "202612021703",
+     "sha256": "0f8744886fde9c1203917f2328ab294eeb56704abbe83d4735469ecfb6fb4c1a",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Germany maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "de"
+   ],
+   "path": "2026.12.04.1200/regional-de.json"
+  },
+  "regional-fr": {
+   "rules": 11888,
+   "bytes": 1470285,
+   "sha256": "d255d05721c6af8d5e6d0fbf4279e17d9acbfd4564b1caad2ba42beeeecb993e",
+   "sourceRules": 14449,
+   "conversionErrors": 20,
+   "sources": [
+    {
+     "name": "Liste FR",
+     "url": "https://easylist-downloads.adblockplus.org/liste_fr.txt",
+     "version": "202612041151",
+     "sha256": "8a275e25a953a42e10eaada150cd4ebc020ccef34c78f9360f437a680e56868c",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "Liste FR maintainers. Licensed CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "fr"
+   ],
+   "path": "2026.12.04.1200/regional-fr.json"
+  },
+  "regional-it": {
+   "rules": 2891,
+   "bytes": 450462,
+   "sha256": "9bd0ca98cb7cd15ed7dc811a8db905d760800dad6d4697420bcc3d8044d5e29e",
+   "sourceRules": 4213,
+   "conversionErrors": 3,
+   "sources": [
+    {
+     "name": "EasyList Italy",
+     "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
+     "version": "202612041151",
+     "sha256": "c7ff441e5d33af79c52e7a895fc040869cc698cad92f19b91041dac1bebe0ca9",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Italy maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "it"
+   ],
+   "path": "2026.12.04.1200/regional-it.json"
+  },
+  "regional-es": {
+   "rules": 1784,
+   "bytes": 299717,
+   "sha256": "fcf888b87ac5992f997f8d83628b93a9246e2c6cb8312c5b1ea485bdd5007fc2",
+   "sourceRules": 2658,
+   "conversionErrors": 8,
+   "sources": [
+    {
+     "name": "EasyList Spanish",
+     "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
+     "version": "202612041151",
+     "sha256": "eb1b2924f32a78a2d9c0ef6c28f182c5f70cb848d7ac95126565b17beeb918ec",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Spanish maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "es",
+    "ca",
+    "gl",
+    "eu"
+   ],
+   "path": "2026.12.04.1200/regional-es.json"
+  },
+  "regional-pt": {
+   "rules": 992,
+   "bytes": 157626,
+   "sha256": "366b8727dca26b6ae6a4a729838dde1dc11d07544db9b2d16cf4fbf4ae7ad71b",
+   "sourceRules": 1688,
+   "conversionErrors": 4,
+   "sources": [
+    {
+     "name": "EasyList Portuguese",
+     "url": "https://easylist-downloads.adblockplus.org/easylistportuguese.txt",
+     "version": "202612041151",
+     "sha256": "03d1d343054f79634fefba4e6741046682d1a1aa9cb7937d2fe927054ce7ed2e",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Portuguese maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "pt"
+   ],
+   "path": "2026.12.04.1200/regional-pt.json"
+  },
+  "regional-nl": {
+   "rules": 1120,
+   "bytes": 169541,
+   "sha256": "a4dc1ed1c901434aab4c7940485d5a759823d77f0632f7acb4982bdac1a08eeb",
+   "sourceRules": 1533,
+   "conversionErrors": 2,
+   "sources": [
+    {
+     "name": "EasyList Dutch",
+     "url": "https://easylist-downloads.adblockplus.org/easylistdutch.txt",
+     "version": "202612041151",
+     "sha256": "60d0c166dd5dd28544cfe3833765498f1c347c83d736985e3e02551d909d4210",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Dutch maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "nl"
+   ],
+   "path": "2026.12.04.1200/regional-nl.json"
+  },
+  "regional-pl": {
+   "rules": 2445,
+   "bytes": 434644,
+   "sha256": "d2be552a0cf503cb671316266ebcf9e2a143206277fed763b7dfeabc6a6aac17",
+   "sourceRules": 3367,
+   "conversionErrors": 1,
+   "sources": [
+    {
+     "name": "EasyList Polish",
+     "url": "https://easylist-downloads.adblockplus.org/easylistpolish.txt",
+     "version": "202612041151",
+     "sha256": "fc9c8cde102c0134cdac23df3813a6e7c3abd452cb5bfda15924f8965f7e5bb1",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Polish maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "pl"
+   ],
+   "path": "2026.12.04.1200/regional-pl.json"
+  },
+  "regional-cs": {
+   "rules": 421,
+   "bytes": 57022,
+   "sha256": "c5009e2155abe49a2b2cc41367be3cc5f2c6aa421a099fbed5c704b3843af89a",
+   "sourceRules": 625,
+   "conversionErrors": 0,
+   "sources": [
+    {
+     "name": "EasyList Czech and Slovak",
+     "url": "https://easylist-downloads.adblockplus.org/easylistczechslovak.txt",
+     "version": "202612041151",
+     "sha256": "7504048e83e0563d58daa020aa1f2837912281e0f7f40fb9541bb633a7bc222d",
+     "license": "CC-BY-SA-4.0",
+     "attribution": "EasyList Czech and Slovak maintainers. Licensed CC BY-SA 4.0."
+    }
+   ],
+   "languages": [
+    "cs",
+    "sk"
+   ],
+   "path": "2026.12.04.1200/regional-cs.json"
+  },
+  "regional-ro": {
+   "rules": 417,
+   "bytes": 63357,
+   "sha256": "267b2fccc0973e5e2014872e02452afe3cbed6ebacf035e2fc3bbd58b5e838d5",
+   "sourceRules": 585,
+   "conversionErrors": 1,
+   "sources": [
+    {
+     "name": "ROList",
+     "url": "https://easylist-downloads.adblockplus.org/rolist.txt",
+     "version": "202612041151",
+     "sha256": "3aa63eb7d8f9a25b5e6cbdf78e142fcd00dd78dd0d1a6fbca0ef8f522df13045",
+     "license": "CC-BY-3.0",
+     "attribution": "ROList maintainers. Licensed CC BY 3.0."
+    }
+   ],
+   "languages": [
+    "ro"
+   ],
+   "path": "2026.12.04.1200/regional-ro.json"
+  },
+  "regional-lv": {
+   "rules": 272,
+   "bytes": 38001,
+   "sha256": "f9ccdbcba38b2a16cd584e59d7c074407b74f796df002b57980fd15279c5bd3d",
+   "sourceRules": 428,
+   "conversionErrors": 3,
+   "sources": [
+    {
+     "name": "Latvian List",
+     "url": "https://easylist-downloads.adblockplus.org/latvianlist.txt",
+     "version": "202612041151",
+     "sha256": "925dc2ae18c56690740aad6401389a1bb14e7bc2d076cec978edfd13b9ec934f",
+     "license": "CC-BY-SA-4.0",
+     "attribution": "Latvian List maintainers. Licensed CC BY-SA 4.0."
+    }
+   ],
+   "languages": [
+    "lv"
+   ],
+   "path": "2026.12.04.1200/regional-lv.json"
+  },
+  "regional-fi": {
+   "rules": 652,
+   "bytes": 127309,
+   "sha256": "389d56ce54cd7bf43785af6eb5a5736b530c4ec4c6c0e5152ae73f0079fec0f7",
+   "sourceRules": 1170,
+   "conversionErrors": 10,
+   "sources": [
+    {
+     "name": "Adblock List for Finland",
+     "url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
+     "version": null,
+     "sha256": "83d2770c0bf602f28ac09f591d28c99f147225b857599e6659625268f4baaf0f",
+     "license": "Unlicense",
+     "attribution": "Finnish EasyList addition maintainers. Released under the Unlicense."
+    }
+   ],
+   "languages": [
+    "fi"
+   ],
+   "path": "2026.12.04.1200/regional-fi.json"
+  },
+  "regional-ru": {
+   "rules": 21768,
+   "bytes": 3312936,
+   "sha256": "c4d0e2ea1014605310a39d9bc80d76f95b4609fc6dbea52bd723f73ad3701a51",
+   "sourceRules": 27224,
+   "conversionErrors": 230,
+   "sources": [
+    {
+     "name": "RU AdList",
+     "url": "https://easylist-downloads.adblockplus.org/ruadlist.txt",
+     "version": "202612041151",
+     "sha256": "ec44ebdd209e23d7c4bf9e88f831931d3d19279318980a23b6892d20d6d25c81",
+     "license": "CC-BY-3.0",
+     "attribution": "RU AdList maintainers. Licensed CC BY 3.0."
+    }
+   ],
+   "languages": [
+    "ru",
+    "uk",
+    "be",
+    "kk",
+    "uz"
+   ],
+   "path": "2026.12.04.1200/regional-ru.json"
+  },
+  "regional-zh": {
+   "rules": 13745,
+   "bytes": 1614131,
+   "sha256": "ad7370270a5e60872f1d19e17735f258d4ef4bb4cfa4735530d35b707f1eed24",
+   "sourceRules": 17700,
+   "conversionErrors": 44,
+   "sources": [
+    {
+     "name": "EasyList China",
+     "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
+     "version": "202612041151",
+     "sha256": "7d89b6300c8216c13d3e12987c8fd7b68519b5c3b63e47ea2c3ddbd2d9fb6b1e",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList China maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "zh"
+   ],
+   "path": "2026.12.04.1200/regional-zh.json"
+  },
+  "regional-ko": {
+   "rules": 1204,
+   "bytes": 175535,
+   "sha256": "7dfc027a27351265ae3bdb3a76c0ce3656515b07fe33cba450ae369eb4efb587",
+   "sourceRules": 1179,
+   "conversionErrors": 1,
+   "sources": [
+    {
+     "name": "KoreanList",
+     "url": "https://easylist-downloads.adblockplus.org/koreanlist.txt",
+     "version": "202612041151",
+     "sha256": "cb2fdc908c2531428f87d64e3164fcf198423a11ec175b8c3f5c5db4cc4d7c56",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the KoreanList maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "ko"
+   ],
+   "path": "2026.12.04.1200/regional-ko.json"
+  },
+  "regional-he": {
+   "rules": 778,
+   "bytes": 152244,
+   "sha256": "c167c76df427f7a0c5917cc8d25699c765a4e8a5cfe4700a6fa0bb5240ef138e",
+   "sourceRules": 1426,
+   "conversionErrors": 10,
+   "sources": [
+    {
+     "name": "EasyList Hebrew",
+     "url": "https://raw.githubusercontent.com/easylist/EasyListHebrew/master/EasyListHebrew.txt",
+     "version": null,
+     "sha256": "bae7e660ae7925c4c6c0642c451c6f3a94fba92b1662cc671fbf01f66b10dab9",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the EasyList Hebrew maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "he"
+   ],
+   "path": "2026.12.04.1200/regional-he.json"
+  },
+  "regional-ar": {
+   "rules": 1252,
+   "bytes": 170151,
+   "sha256": "7cef5a7c710993d2ac8ccda85a19d422666ad878e29693800f9df98c946c2e31",
+   "sourceRules": 1603,
+   "conversionErrors": 1,
+   "sources": [
+    {
+     "name": "Liste AR",
+     "url": "https://easylist-downloads.adblockplus.org/Liste_AR.txt",
+     "version": "202612041151",
+     "sha256": "2a7c79b0909f0b15203ba761d22162b30126458842c5e643a6238213b633eebb",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "Liste AR maintainers. Licensed CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "ar"
+   ],
+   "path": "2026.12.04.1200/regional-ar.json"
+  },
+  "regional-in": {
+   "rules": 9275,
+   "bytes": 1505539,
+   "sha256": "e36140a0a00553a2aa1ac37b5fa6605af9931fd0dbd9479c07c63aaad114ee0f",
+   "sourceRules": 10800,
+   "conversionErrors": 0,
+   "sources": [
+    {
+     "name": "IndianList",
+     "url": "https://easylist-downloads.adblockplus.org/indianlist.txt",
+     "version": "202612041151",
+     "sha256": "23f2ead90fd6186a915605774c6aab1125281714d52459bbd11f09d422073ef4",
+     "license": "CC-BY-SA-3.0",
+     "attribution": "The EasyList authors and the IndianList maintainers (https://easylist.to/). Licensed under the EasyList licence (GPLv3+ or CC BY-SA 3.0+); bitClear uses CC BY-SA 3.0."
+    }
+   ],
+   "languages": [
+    "hi",
+    "bn",
+    "gu",
+    "kn",
+    "ml",
+    "mr",
+    "ne",
+    "pa",
+    "ta",
+    "te",
+    "ur",
+    "or",
+    "as",
+    "si"
+   ],
+   "path": "2026.12.04.1200/regional-in.json"
+  }
+ }
+}
